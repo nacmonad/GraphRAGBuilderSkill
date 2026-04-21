@@ -1,0 +1,32 @@
+# Generated MCP output packages (can be large due to embeddings)
+/output/
+
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Playwright
+.playwright/
+playwright-report/
+
+# sentence-transformers model cache
+.cache/
+~/sentence_transformers/
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
